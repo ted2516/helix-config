@@ -1,0 +1,49 @@
+# === 主题 ===
+theme = "onedark"
+
+# === 编辑器基础 ===
+[editor]
+line-number = "relative"          # 相对行号，当前行显示绝对行号
+cursorline = true                 # 高亮当前行
+color-modes = true                # 不同模式显示不同颜色
+bufferline = "multiple"           # 显示已打开文件列表
+rulers = [80, 120]                # 80/120 列处显示参考线
+scrolloff = 10                    # 光标距边缘保留 10 行
+idle-timeout = 100                # LSP 空闲触发时间（毫秒）
+mouse = true                     # 禁用鼠标，纯键盘操作
+auto-save = true                  # 焦点离开时自动保存（依赖终端支持）
+
+# === 光标形状 ===
+[editor.cursor-shape]
+insert = "bar"                    # 插入模式：竖线
+normal = "block"                  # 普通模式：方块
+select = "underline"              # 选择模式：下划线
+
+# === 搜索 ===
+[editor.search]
+smart-case = true                 # 智能大小写：全小写时忽略大小写，含大写则区分
+
+# === 缩进参考线 ===
+[editor.indent-guides]
+render = true                     # 显示缩进层级线
+
+# === LSP 行为 ===
+[editor.lsp]
+display-inlay-hints = true        # 显示类型提示（需语言服务器支持）
+display-messages = true           # 显示 LSP 消息
+auto-signature-help = true        # 自动弹出参数签名提示
+
+# === 状态栏 ===
+[editor.statusline]
+left = ["mode", "spinner", "file-name", "file-modification-indicator"]
+center = ["diagnostics"]
+right = ["selections", "position", "file-type"]
+separator = "│"
+mode.normal = "NOR"
+mode.insert = "INS"
+mode.select = "SEL"
+
+# === 文件选择器 ===
+[editor.file-picker]
+hidden = false                    # 不显示隐藏文件
+git-ignore = true                 # 遵循 .gitignore
